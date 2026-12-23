@@ -10,3 +10,4 @@ chips
 christmas
 tree
 chocolates
+decorations
