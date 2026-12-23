@@ -12,3 +12,4 @@ tree
 chocolates
 decorations
 gifts
+wreath
